@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Inicial</title>
+    <link rel="stylesheet" href="/css/bootstrap-slate.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./css/estilos_formulario.css">
+    <script src="./js/procesar_form.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col col-3"></div>
+            <div class="col col-9">
+                <form id="miFormulario" action="" method="post">
+                    <div class="row">
+                        <div class="col">
+                            <h3>Formulario Registro</h3>
+                        </div>
+                    </div>
+                    <br>
+
+                    <div class="row">
+                        <div class="col">
+                            <label for="input_nombre" class="form-label">Nombre completo:</label>
+                            <input type="text" class="form-control" id="input_nombre" placeholder="Ingrese nombre completo">
+                            <p id="error_nombre" class="mensajeError" style="display:none; color:red;">Nombre es requerido</p>
+                        </div>
+                        <div class="col">
+                            <label for="input_rut" class="form-label">RUT:</label>
+                            <input type="text" class="form-control" id="input_rut" placeholder="Ej: 12345678-9">
+                            <p id="error_rut" class="mensajeError" style="display:none; color:red;">RUT inválido</p>
+                        </div>
+                    </div>
+                    <br>
+
+                    <div class="row">
+                        <div class="col">
+                            <label for="input_email" class="form-label">Email:</label>
+                            <input type="email" class="form-control" id="input_email" placeholder="usuario@servidor.algo">
+                            <p id="error_email" class="mensajeError" style="display:none; color:red;">Email inválido</p>
+                        </div>
+                        <div class="col">
+                            <label for="input_cv" class="form-label">Curriculum Vitae:</label>
+                            <input type="file" class="form-control" id="input_cv">
+                            <p id="error_cv" class="mensajeError" style="display:none; color:red;">Solo formato .docx o .pdf</p>
+                        </div>
+                    </div>
+                    <br>
+
+                    <div class="row">
+                        <div class="col">
+                            <label for="inputFechaNac" class="form-label">Fecha Nacimiento (dd/MM/yyyy):</label>
+                            <input type="text" class="form-control" id="inputFechaNac" placeholder="dd/MM/yyyy">
+                            <p id="error_fecha" class="mensajeError" style="display:none; color:red;">Formato de fecha incorrecto</p>
+                        </div>
+
+                        <div class="col">
+                            <p>Seleccione Género:</p>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="radioGenero" id="radioMasc" value="M">
+                                <label class="form-check-label" for="radioMasc">Masculino</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="radioGenero" id="radioFem" value="F">
+                                <label class="form-check-label" for="radioFem">Femenino</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="radioGenero" id="radioOtro" value="O">
+                                <label class="form-check-label" for="radioOtro">Otro</label>
+                            </div>
+                        </div>
+                    </div>
+                    <br>
+
+                    <div class="row">
+                        <div class="col">
+                            <label for="input_contrasena" class="form-label">Contraseña:</label>
+                            <input type="password" class="form-control" id="input_contrasena" placeholder="Ingrese contraseña">
+                            <p id="error_contrasena" class="mensajeError" style="display:none; color:red;">Reglas de contraseña no cumplidas</p>
+                        </div>
+                        <div class="col">
+                            <label for="input_confirm_contrasena" class="form-label">Confirme Contraseña:</label>
+                            <input type="password" class="form-control" id="input_confirm_contrasena" placeholder="Repita contraseña">
+                            <p id="error_confirmacion" class="mensajeError" style="display:none; color:red;">Contraseñas no son iguales</p>
+                        </div>
+                    </div>
+
+                    <br>
+                    <div class="row">
+                        <div class="col"></div>
+                        <div class="col">
+                            <button type="button" onclick="cancelarFormulario()" class="btn btn-secondary">Cancelar</button>
+                            <button type="button" onclick="validarFormulario()" class="btn btn-primary">Enviar</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
